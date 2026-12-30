@@ -91,11 +91,19 @@ My contributions include:
 
 ## ✦ Technology & Tools
 
-- HTML
-- CSS
+**Web Development**
+- HTML5
+- CSS3
 - JavaScript
-- AI-assisted development tools
-- Supabase — planned / integration in progress
+- Supabase – Backend and database development (planned/integration in progress).
+
+**AI-Assisted Development**
+- Claude – AI-assisted coding, feature development and UI implementation.
+- ChatGPT – Product planning, brainstorming, problem-solving and development guidance.
+
+**Version Control & Project Management**
+- GitHub – Version control, repository management and project documentation.
+
 
 ---
 
